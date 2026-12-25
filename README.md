@@ -1,6 +1,6 @@
 # One App, Three Clouds
 
-![One small app in the middle, with AWS, Azure and Google Cloud around it](docs/cover.jpg)
+![One app, a thin file for each cloud, and the same answer from all three](docs/cover.jpg)
 
 The same small API, ready for AWS Lambda, Azure Functions and Google Cloud Run. Put the three folders side by side to see what is really different: about ten lines.
 
@@ -8,13 +8,6 @@ Send it some text and it tells you the reading time:
 
 ```json
 {"text": "one two three"}   →   {"words": 3, "minutes": 1}
-```
-
-```mermaid
-flowchart LR
-    L[aws/lambda_function.py] --> A[app.py]
-    Z[azure/function_app.py] --> A
-    G[google/main.py] --> A
 ```
 
 [app.py](app.py) holds the real work and knows nothing about any cloud. Each cloud gets a thin file that translates.
