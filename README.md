@@ -4,6 +4,14 @@
 
 The same small API, ready for AWS Lambda, Azure Functions and Google Cloud Run. Put the three folders side by side to see what is really different: about ten lines.
 
+| Before you start | |
+| --- | --- |
+| **Who it's for** | People who know one cloud a little and wonder about the others |
+| **Know first** | Simple Python, and one finished project from [the cloud path](https://github.com/chhavi-gg/cloud-learning-path) |
+| **Why it matters** | If the real work of your app is kept apart from the cloud, moving later is much easier |
+| **At the end** | The same app, ready for three clouds, and proof of how little is different |
+| **Time and cost** | About 1 hour to read and test, free. Putting it online may cost a little |
+
 Send it some text and it tells you the reading time:
 
 ```json
@@ -68,3 +76,17 @@ Remove it: `gcloud run services delete reading-time --region us-central1`
 The tests cover the code and the AWS template, not the deploy commands. Those follow each cloud's own guide and need your account.
 
 [MIT licence](LICENSE)
+
+## Three ideas to try
+
+- **Easy:** Make it count sentences too, in one place, and see all three clouds change.
+- **Medium:** Put it online on two clouds and compare the steps you needed.
+- **Harder:** Add a database, keep the cloud parts thin, and write down what got harder.
+
+## Where this is used at work
+
+Architects are often asked "how hard would it be to move?". This shows what an honest answer looks like.
+
+## Next step
+
+Look up more matching services in the [Cloud Service Finder](https://chhavi-gg.github.io/cloud-service-finder/), or go on with [the cloud path](https://github.com/chhavi-gg/cloud-learning-path).
